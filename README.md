@@ -20,6 +20,7 @@ The repos below are that work.
 
 | Project | Problem it solves | Connects | Stack |
 |---------|-------------------|----------|-------|
+| **[TC_TO_FORM_RMDR](https://github.com/ostafford/TC_TO_FORM_RMDR)** | Staff who clock out without the required form get reminded, then managers are told | Connecteam Time Clock + Forms → Connecteam Chat | TypeScript, Cloudflare Workers, D1 |
 | **[eh-payroll-sync](https://github.com/ostafford/eh-payroll-sync)** | Staff enter their details once instead of twice | Connecteam → Employment Hero Payroll | TypeScript, Cloudflare Workers |
 | **[JS_Import_TC](https://github.com/ostafford/JS_Import_TC)** | Admins turn an exported schedule into Time Clock entries by dropping the file into a chat | Connecteam Chat → Connecteam Time Clock | JavaScript, Node.js, webhooks |
 | **[WageTeam](https://github.com/ostafford/WageTeam)** | Timesheets flow into payroll without re-keying | Connecteam timesheet CSV → WageEasy XML | Python |
