@@ -3,7 +3,7 @@
 
   # Hey, I'm Okky 👋🏼
 
-  **Onboarding Manager @ Connecteam** · Building API & webhook integrations that close product gaps for clients · Heading toward Solutions Engineering
+  **Onboarding & Account Manager @ Connecteam** · Building API & webhook integrations that close product gaps for clients · Heading toward Solutions Engineering
 
   📍 Melbourne, Australia 🇦🇺
 </div>
@@ -12,7 +12,7 @@
 
 ## 🔌 What I'm working on
 
-As an Onboarding Manager at Connecteam, I see where the product stops short of what a client's business actually needs. I close those gaps with integrations built on Connecteam's API and webhooks: syncing data into payroll systems, turning exports into timesheets, and automating the steps people were doing by hand.
+As an Onboarding & Account Manager at Connecteam, I see where the product stops short of what a client's business actually needs. I close those gaps with integrations built on Connecteam's API and webhooks: syncing data into payroll systems, turning exports into timesheets, and automating the steps people were doing by hand.
 
 The repos below are that work.
 
